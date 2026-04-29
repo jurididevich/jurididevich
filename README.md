@@ -48,7 +48,7 @@
 
 ```text
 End-to-end systems across sensing, inference, orchestration and media output.
-Applied intelligence for cinema, interaction, research and production.
+10+ years across AI, media systems, interaction design and research environments.
 ```
 
 ---
@@ -75,32 +75,37 @@ ESP32, sensor integration, physical computing, real-time interaction devices.
 
 ### Neurotafl
 Tactile learning system bridging physical interfaces, cognition and adaptive intelligence.  
-Published in Springer proceedings (2023).  
+Published in Springer (2023).
 HCI · Embedded Systems · Cognitive Research
 
+### NEU-Theatre
+Neurotheatre / lighting-design context developed with ITMO University and CLD ITMO University in 2017.   
+Neurotheatre · Lighting Design · Interactive Systems · Research-to-Practice
+
 ### Demultiplexia
-Experimental neurotheatre project where dancers' brainwaves generated real-time audiovisual output on stage.  
-Directed by Yury Didevich and Aleksander Väljamäe; performed with Tallinn University researchers at Bozar, Brussels.  
+Neurotheatre project developed with Tallinn University researchers.  
+Dancers' brainwaves generated real-time audiovisual output during performance.  
+Presented at Bozar, Brussels.  
 Neurotheatre · EEG · Real-time AV · Performance Systems
 
 ### Neurointegrum
-Interdisciplinary neuro-performance system premiered at Alexandrinsky Theatre, St. Petersburg.  
+Interdisciplinary neuro-performance system premiered at Alexandrinsky Theatre.  
 Featured on Habr; live EEG-driven media with multichannel spatial audio.  
 Neurotechnology · Live Systems · EEG · Interactive Media
 
 ### Cyber Monkey
-Permanent interactive audiovisual sculpture at Ivan Pavlov Memorial Museum, Koltushi.  
-Created with the Group of Physiology of Sensory Systems of Primates.  
-Artificial neural network built from real primate psychophysiological data; the system observes visitors and generates its own internal representation of the world.  
+Permanent interactive audiovisual sculpture at Ivan Pavlov Memorial Museum.  
+Neural network trained on primate psychophysiological data, generating autonomous visitor-responsive behavior.  
 Neural Networks · Interactive Systems · Art-Science · Permanent Installation
 
 ### Red Hot Chili Ice Cream
-Feature film. Action / Sci-Fi. Budget: €1M.  
-AI-assisted VFX workflows and generative post-production pipeline; listed on IMDb.  
+Feature sci-fi film listed on IMDb.  
+AI-assisted VFX workflows and generative post-production systems.  
 Film Production · AI VFX · Pipeline Architecture · Sci-Fi
 
 ### GyroCube
-Sensor-based intelligent object for gesture interaction and spatial learning systems.  
+Sensor-based intelligent object for gesture interaction and spatial learning.  
+Developed in collaboration with the Center of Usability and Mixed Reality at ITMO University.  
 ESP32 · BLE · IMU · Embedded Firmware
 
 ### Autonomous AI Ops
@@ -112,20 +117,17 @@ n8n · PostgreSQL · pgvector · AI Automation
 ## Selected Links
 
 - Website: [aicinema.online](https://aicinema.online)
-- GitHub: [github.com/jurididevich](https://github.com/jurididevich)
-- Neurointegrum: [Habr article](https://habr.com/ru/articles/217565/) · [Facebook](https://www.facebook.com/neurointegrum/)
-- Demultiplexia: [Tallinn University](https://www.tlu.ee/en/dt/news/tlu-researchers-will-perform-neurotheatre-brussels) · [HCI@TLU](https://hci.tlu.ee/portfolio/demultiplexia/) · [Bozar](https://www.bozar.be/en/calendar/neurotheatre-collective)
+- IMDb: [Red Hot Chili Ice Cream](https://www.imdb.com/title/tt35871285/)
+- Neurointegrum: [Habr article](https://habr.com/ru/articles/217565/)
+- Demultiplexia: [Tallinn University](https://www.tlu.ee/en/dt/news/tlu-researchers-will-perform-neurotheatre-brussels) · [Bozar](https://www.bozar.be/en/calendar/neurotheatre-collective)
 - Cyber Monkey: [Pavlov Museum](https://pavlov-koltushi.ru/cybermonkey)
-- Red Hot Chili Ice Cream: [IMDb](https://www.imdb.com/title/tt35871285/)
 
 ---
 
 ## Edge
 
-Most people can train a model, deploy a server or assemble a pipeline.  
-Fewer can turn that into a film, an installation, a visual system or a commercially usable media workflow.
-
-Technology without aesthetic is expensive noise.
+Many can build tools.  
+Fewer can turn tools into outcomes people remember.
 
 ---
 
@@ -149,13 +151,13 @@ Technology without aesthetic is expensive noise.
 
 ## Stack
 
+![System-on-Chip](https://img.shields.io/badge/System_on_Chip-ESP32%20%7C%20Edge%20AI-0d1117?style=flat-square&logo=espressif&logoColor=00e5ff)
+![AI Models](https://img.shields.io/badge/AI_Inference-Fine--tuning%20%7C%20RAG-0d1117?style=flat-square&logo=openai&logoColor=00e5ff)
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00e5ff)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00e5ff)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=00e5ff)
 ![n8n](https://img.shields.io/badge/n8n-0d1117?style=flat-square&logo=n8n&logoColor=00e5ff)
-![ESP32](https://img.shields.io/badge/ESP32-0d1117?style=flat-square&logo=espressif&logoColor=00e5ff)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-0d1117?style=flat-square&logoColor=00e5ff)
+![Docker](https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=00e5ff)
 
 ---
 
