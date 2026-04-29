@@ -30,7 +30,7 @@
   <rect x="0" y="0" width="860" height="2" fill="url(#gline)"/>
   <rect x="0" y="178" width="860" height="2" fill="url(#gline)"/>
   <text x="430" y="85" font-family="Courier New, monospace" font-size="42" font-weight="700" fill="#e8eaf0" text-anchor="middle" filter="url(#glow)" letter-spacing="6">YURI DIDEVIČ</text>
-  <text x="430" y="120" font-family="Courier New, monospace" font-size="13" font-weight="400" fill="#00e5ff" text-anchor="middle" letter-spacing="4" opacity="0.9">APPLIED INTELLIGENCE ARCHITECT · BARCELONA</text>
+  <text x="430" y="120" font-family="Courier New, monospace" font-size="13" font-weight="400" fill="#00e5ff" text-anchor="middle" letter-spacing="4" opacity="0.9">APPLIED INTELLIGENCE ARCHITECT · BARCELONA</text><br/>
   <text x="430" y="150" font-family="Courier New, monospace" font-size="10" font-weight="300" fill="#7a8599" text-anchor="middle" letter-spacing="2">Autonomous media pipelines · AI · Biosignals · Production systems</text>
 </svg>
 
