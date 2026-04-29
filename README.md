@@ -45,8 +45,8 @@
 </div>
 
 ---
-
-End-to-end systems across sensing, inference, orchestration and media output.  
+Applied intelligence across sensing, inference, media and production.
+From embedded systems and biosignals to cinematic and deployable outcomes.
 10+ years across AI, media systems, interaction design and research environments.  
 Built across research labs, theatres, museums, film production and startup environments.
 
