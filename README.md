@@ -48,13 +48,12 @@
 
 I build systems where signals become cinema —  
 combining AI, biosignals and production infrastructure into deployable outcomes.  
-Deployed in performance environments, museums and production pipelines.  
 Built across research labs, theatres, museums, film production and startup environments.
-
----
 
 Primary focus: AI-native production systems for film, synthetic media and biosignal interfaces.  
 Because intelligence without output is just research. Output without intelligence is just content.
+
+---
 
 ## Currently Building
 
@@ -84,7 +83,7 @@ ESP32, sensor integration, physical computing, real-time interaction devices.
 
 ## Selected Work
 
-### Live & Installed Work
+## Live & Installed Work
 
 ### Demultiplexia
 Dancers' brainwaves generated real-time audiovisual output on stage.  
@@ -107,7 +106,7 @@ Live EEG-driven media with multichannel spatial audio. Featured on Habr.
 
 ---
 
-### Research & Production
+## Research & Production
 
 ### Neurotafl
 Tactile learning system bridging physical interfaces, cognition and adaptive intelligence.  
